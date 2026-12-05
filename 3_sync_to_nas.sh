@@ -15,4 +15,5 @@ esac
 
 [[ -d "$LIBRARY_ROOT" ]] || { echo "Missing source: $LIBRARY_ROOT" >&2; exit 1; }
 
+echo "$LIBRARY_ROOT -> $NAS_ROOT"
 rsync -avh --progress --partial $dry_run_flag "$LIBRARY_ROOT/" "$NAS_ROOT/"

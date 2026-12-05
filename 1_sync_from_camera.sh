@@ -14,6 +14,8 @@ case "${1:-}" in
   *) echo "Usage: $0 [--dry-run]" >&2; exit 1 ;;
 esac
 
+echo "$CAMERA_ROOT -> $EXPORT_ROOT"
+
 for folder_name in "${FOLDERS_TO_COPY[@]}"; do
   source_folder="$CAMERA_ROOT/$folder_name/"
   destination_folder="$EXPORT_ROOT/$folder_name/"
