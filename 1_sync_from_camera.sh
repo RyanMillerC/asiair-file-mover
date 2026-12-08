@@ -23,7 +23,7 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-filter_args=()
+filter_args=(--exclude="*.jpg" --exclude="*.JPG")
 if [[ -n "$targets" ]]; then
   IFS=',' read -ra target_list <<< "$targets"
   selected_calibration=()
